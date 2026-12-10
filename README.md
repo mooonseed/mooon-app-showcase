@@ -1,4 +1,4 @@
-# MOOON — Project Showcase & Future Vision
+# MOOON: Project Showcase & Future Vision
 
 An independent digital sanctuary for original music, meditation, artistic expression and community, built through AI-assisted development.
 
